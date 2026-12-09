@@ -1,0 +1,19 @@
+[dumpfile] "decryption.vcd"
+[size] 1440 820
+*-22.000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+@28
+decryption_test.clk
+@28
+decryption_test.rst_n
+@22
+decryption_test.r_Cipher_Text[127:0]
+@22
+decryption_test.r_Key[127:0]
+@22
+decryption_test.w_Round_Count[3:0]
+@22
+decryption_test.w_State[127:0]
+@28
+decryption_test.w_Done
+@22
+decryption_test.w_Plain_Text[127:0]

@@ -1,0 +1,35 @@
+[dumpfile] "round_trip.vcd"
+[size] 1440 820
+*-22.000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+@28
+round_trip_test.clk
+@22
+round_trip_test.plaintext[127:0]
+@22
+round_trip_test.key[127:0]
+@22
+round_trip_test.expected_cipher[127:0]
+@28
+round_trip_test.enc_reset_n
+@22
+round_trip_test.enc_count[3:0]
+@22
+round_trip_test.enc_state[127:0]
+@22
+round_trip_test.enc_round_key[127:0]
+@28
+round_trip_test.enc_done
+@22
+round_trip_test.ciphertext[127:0]
+@28
+round_trip_test.dec_reset_n
+@22
+round_trip_test.dec_count[3:0]
+@22
+round_trip_test.dec_state[127:0]
+@22
+round_trip_test.dec_round_key[127:0]
+@28
+round_trip_test.dec_done
+@22
+round_trip_test.recovered[127:0]

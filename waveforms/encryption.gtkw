@@ -1,0 +1,19 @@
+[dumpfile] "encryption.vcd"
+[size] 1440 820
+*-22.000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+@28
+encryption_test.clk
+@28
+encryption_test.rst_n
+@22
+encryption_test.r_Plain_Text[127:0]
+@22
+encryption_test.r_Key[127:0]
+@22
+encryption_test.w_Round_Count[3:0]
+@22
+encryption_test.w_State[127:0]
+@28
+encryption_test.w_Done
+@22
+encryption_test.w_Cipher_Text[127:0]

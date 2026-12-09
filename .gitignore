@@ -22,3 +22,10 @@ yarn-debug.log*
 yarn-error.log*
 .DS_Store
 Thumbs.db
+
+# CRYPTOCORE demonstration waveforms
+!waveforms/encryption.vcd
+!waveforms/decryption.vcd
+!waveforms/round_trip.vcd
+waveforms/.run/
+__pycache__/
